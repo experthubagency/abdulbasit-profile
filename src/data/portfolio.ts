@@ -45,10 +45,10 @@ export const socials: SocialLink[] = [
     href: "https://instagram.com/mystiqueabdulbasit",
     handle: "@mystiqueabdulbasit",
   },
-  {
-    label: "Live Portfolio",
-    href: "https://www.abdulbasitabubakar.cv/",
-    handle: "abdulbasitabubakar.cv",
+ {
+    label: "Fiverr",
+    href: "https://www.fiverr.com/sohmad_expert",
+    handle: "@sohmad_expert",
   },
 ];
 
@@ -185,6 +185,7 @@ export const projects: Project[] = [
     summary:
       "A fashion concept storefront with interactive and 3D scrollytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/velora-fashion.png",
   },
   {
     slug: "veloura-pro",
@@ -194,6 +195,7 @@ export const projects: Project[] = [
     summary:
       "An interactive concept storefront built around scroll-led product storytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/veloura-pro.png",
   },
   {
     slug: "formrun",
@@ -203,6 +205,7 @@ export const projects: Project[] = [
     summary:
       "An interactive concept storefront with 3D scrollytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/formrun.png",
   },
   {
     slug: "footwear-concept",
@@ -212,6 +215,7 @@ export const projects: Project[] = [
     summary:
       "A footwear concept storefront that presents the product through interactive scrollytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/footwear-concept.png",
   },
   {
     slug: "forme-home-decor",
@@ -221,6 +225,7 @@ export const projects: Project[] = [
     summary:
       "A home decor concept brand with an interactive storefront experience, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/forme-home-decor.png",
   },
   {
     slug: "saffron-fire",
@@ -230,6 +235,7 @@ export const projects: Project[] = [
     summary:
       "A concept brand storefront with interactive scrollytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/saffron-fire.png",
   },
   {
     slug: "afterglow",
@@ -239,6 +245,7 @@ export const projects: Project[] = [
     summary:
       "A concept brand storefront with interactive scrollytelling, live on Vercel.",
     tags: conceptTags,
+    image: "/images/work/afterglow.png",
   },
   {
     slug: "siteinsightpro",
@@ -271,6 +278,7 @@ export const projects: Project[] = [
     url: "https://fibranomada.com",
     summary: "A live client storefront and brand site.",
     tags: ["Client work", "Storefront", "Brand"],
+    image: "/images/work/fibra-nomada.png",
   },
 ];
 
