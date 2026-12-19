@@ -25,6 +25,13 @@ export default function AboutPage() {
         <div className="container-page grid gap-14 py-14 lg:grid-cols-12 lg:py-24">
           <aside className="lg:col-span-4">
             <Reveal>
+              <div className="mb-8 overflow-hidden border border-line bg-ink/5">
+                <img
+                  src="/image/portrait.png"
+                  alt={site.fullName}
+                  className="aspect-[4/5] w-full object-cover object-top"
+                />
+              </div>
               <p className="label">{site.fullName}</p>
               <dl className="mt-6 border-t border-line">
                 {facts.map((fact) => (
