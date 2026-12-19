@@ -27,7 +27,7 @@ export default function AboutPage() {
             <Reveal>
               <div className="mb-8 overflow-hidden border border-line bg-ink/5">
                 <img
-                  src="/image/portrait.png"
+                  src="/image/portrait.jpg"
                   alt={site.fullName}
                   className="aspect-[4/5] w-full object-cover object-top"
                 />
