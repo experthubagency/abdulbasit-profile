@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #f6f4ef;
+  color: #111111;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #14213d;
+  color: #f6f4ef;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #b08d57;
+  outline-offset: 3px;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .label {
+    @apply font-mono text-[11px] uppercase tracking-label text-ink/60;
+  }
+
+  .display-xl {
+    @apply font-display text-[clamp(2.75rem,8.5vw,7.5rem)] leading-[0.95] tracking-tight;
+  }
+
+  .display-hero {
+    @apply font-display text-[clamp(2.5rem,6.4vw,5.9rem)] leading-[0.98] tracking-tight;
+  }
+
+  .display-lg {
+    @apply font-display text-[clamp(2.25rem,5.5vw,4.75rem)] leading-[1.02] tracking-tight;
+  }
+
+  .display-md {
+    @apply font-display text-[clamp(1.75rem,3.5vw,2.75rem)] leading-[1.1] tracking-tight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
