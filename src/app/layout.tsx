@@ -52,12 +52,38 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Abdulbasit Abubakar",
+  url: "https://www.abdulbasitabubakar.cv/",
+  email: "mailto:abubakarabdulbasit81@gmail.com",
+  jobTitle: [
+    "Website Designer",
+    "E-Commerce & Shopify Specialist",
+    "Brand Designer",
+    "Digital Marketer",
+    "Executive CV & LinkedIn Strategist",
+  ],
+  sameAs: [
+    "https://www.linkedin.com/in/abdulbasit-abubakar-32a1a33b7",
+    "https://github.com/experthubagency",
+    "https://x.com/abdulbasit_cro",
+    "https://www.instagram.com/mystiqueabdulbasit",
+    "https://www.tiktok.com/@brandcoree",
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen font-sans">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
