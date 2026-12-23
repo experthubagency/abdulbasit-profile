@@ -3,6 +3,7 @@ import { Geist_Mono, Hanken_Grotesk, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { FloatingContact } from "@/components/layout/floating-contact";
 import { site } from "@/data/portfolio";
 
 const display = Instrument_Serif({
@@ -87,6 +88,7 @@ export default function RootLayout({
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
+        <FloatingContact/>
       </body>
     </html>
   );
